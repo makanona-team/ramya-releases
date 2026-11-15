@@ -1,9 +1,13 @@
 {
-  "vc": 5,
-  "vn": "2.3",
-  "url": "https://github.com/makanona-team/ramya-releases/releases/download/v2.3/ramya-v2.3.apk",
-  "size": 4621479,
+  "vc": 6,
+  "vn": "2.4",
+  "url": "https://github.com/makanona-team/ramya-releases/releases/download/v2.4/ramya-v2.4.apk",
+  "size": 5016482,
   "force": false,
   "min": 0,
-  "notes": []
+  "notes": [
+    "🔍 زر «البحث عن تحديث» في ⓘ حول",
+    "🔔 إشعار تلقائي عند توفر نسخة جديدة، والتنزيل والتثبيت من داخل رمية",
+    "⚠️ دعم التحديث الإجباري"
+  ]
 }
