@@ -1,0 +1,23 @@
+{
+  "_help": "ملف التحكم بتطبيق رمية. switches: اكتب false لإيقاف ميزة عند الجميع و true لإعادتها. announcements: كل إعلان بين قوسين {} وبين كل إعلانين فاصلة. id يجب أن يكون مختلفاً لكل إعلان. لحذف إعلان احذفه كاملاً مع الفاصلة التي قبله.",
+  "off_message": "هذه الميزة متوقفة مؤقتاً من المطوّر",
+  "switches": {
+    "send_apps": true,
+    "cable": true,
+    "browser": true,
+    "share_ramya": true,
+    "sound": true,
+    "nfc": true,
+    "new_phone": true,
+    "folders": true
+  },
+  "announcements": [
+    {
+      "id": "welcome-2-5",
+      "title": "أهلاً بك في رمية 2.5",
+      "body": "واجهة جديدة بالكامل. ومن الآن تصلك هنا رسائل المطوّر عن التحديثات والتغييرات.",
+      "date": "2026-11-20",
+      "link": ""
+    }
+  ]
+}
