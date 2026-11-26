@@ -1,0 +1,28 @@
+{
+  "vc": 1024,
+  "vn": "2.6",
+  "url": "https://github.com/makanona-team/ramya-releases/releases/download/v2.6-b24/ramya-v2.6.apk",
+  "size": 5230915,
+  "tag": "v2.6-b24",
+  "force": false,
+  "min": 0,
+  "notes": [
+    "📶 أرسل أي تطبيق مثبت إلى هاتف لا يملك رمية مباشرة بالبلوتوث",
+    "🔄 شريط التحديث صار أوضح: نسختك والنسخة المتوفرة، مع زر «لاحقاً»",
+    "🔔 الإعلانات تصلك فور فتح التطبيق",
+    "تحسينات في الأداء والاستقرار"
+  ],
+  "dev_notes": [
+    "Beta channel (version-beta.json) + manual 'Publish to users' workflow",
+    "Build fingerprint: BuildConfig SHA/run/branch/time in About + crash report",
+    "versionCode = 1000 + GITHUB_RUN_NUMBER",
+    "Signing password moved to secret KEYSTORE_PASSWORD; build fails if secrets missing",
+    "Control.json refresh on resume (>= 60 s)",
+    "Bluetooth send: ACTION_SEND to com.android.bluetooth with chooser fallback; .zip fallback; split APK blocked with explanation"
+  ],
+  "build": {
+    "sha": "e0e59a0",
+    "run": "24",
+    "branch": "dev"
+  }
+}
