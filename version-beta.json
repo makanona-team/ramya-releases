@@ -1,28 +1,28 @@
 {
-  "vc": 1024,
-  "vn": "2.6",
-  "url": "https://github.com/makanona-team/ramya-releases/releases/download/v2.6-b24/ramya-v2.6.apk",
-  "size": 5230915,
-  "tag": "v2.6-b24",
+  "vc": 1026,
+  "vn": "2.7",
+  "url": "https://github.com/makanona-team/ramya-releases/releases/download/v2.7-b26/ramya-v2.7.apk",
+  "size": 5253803,
+  "tag": "v2.7-b26",
   "force": false,
   "min": 0,
   "notes": [
-    "📶 أرسل أي تطبيق مثبت إلى هاتف لا يملك رمية مباشرة بالبلوتوث",
-    "🔄 شريط التحديث صار أوضح: نسختك والنسخة المتوفرة، مع زر «لاحقاً»",
-    "🔔 الإعلانات تصلك فور فتح التطبيق",
-    "تحسينات في الأداء والاستقرار"
+    "🔳 ربط بالباركود مثل SHAREit: يعمل والهاتفان على بيانات الهاتف أو بدون أي شبكة",
+    "⚡ الربط على نفس الواي فاي صار فورياً حتى مع الراوترات التي تمنع البحث",
+    "🔐 الربط بالباركود لا يحتاج تأكيد الأرقام الأربعة",
+    "🚀 نقل أسرع واتصال أثبت أثناء الإرسال"
   ],
   "dev_notes": [
-    "Beta channel (version-beta.json) + manual 'Publish to users' workflow",
-    "Build fingerprint: BuildConfig SHA/run/branch/time in About + crash report",
-    "versionCode = 1000 + GITHUB_RUN_NUMBER",
-    "Signing password moved to secret KEYSTORE_PASSWORD; build fails if secrets missing",
-    "Control.json refresh on resume (>= 60 s)",
-    "Bluetooth send: ACTION_SEND to com.android.bluetooth with chooser fallback; .zip fallback; split APK blocked with explanation"
+    "QR v2 (RAMYA2): all IPv4s + LocalOnlyHotspot SSID/pass + one-time token; old RAMYA QR still accepted",
+    "Scanner: parallel TCP hello to every IP (1.8 s), then WifiNetworkSpecifier join + bindProcessToNetwork (legacy addNetwork on <=9)",
+    "QR token in pair msg -> auto-trust both sides (no 4-digit dialog)",
+    "Control over TCP ('ctl') when UDP is silent >4 s or via hotspot; TCP keep-alive ping every 2 s for linked peers",
+    "256 KB buffers, 1 MB socket buffers, WifiLock LOW_LATENCY during transfers",
+    "Developer: 🩺 link diagnostics page (status + 200-line log, copy button)"
   ],
   "build": {
-    "sha": "e0e59a0",
-    "run": "24",
+    "sha": "5ce8960",
+    "run": "26",
     "branch": "dev"
   }
 }
